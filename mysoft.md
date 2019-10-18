@@ -2,7 +2,9 @@
 
 [下载地址1 免费](http://ld.duoduoshao.com/share.html?channel=kdl16)
 
-[下载地址2 免费](http://da.aicaibai.com/share.html?channel=kdl16)
+[下载地址2 免费](http://jd.zlruijin.com/share.html?channel=tg-10023)
+
+[下载地址3 免费](http://da.aicaibai.com/share.html?channel=kdl16)
 
 
 
