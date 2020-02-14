@@ -2,4 +2,6 @@
 
 [免费下载](https://dl11.x24hr.com/)
 
+[免费下载](https://ymiasz.com/)
+
 仅供学习交流使用!
