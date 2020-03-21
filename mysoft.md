@@ -2,6 +2,6 @@
 
 免费下载：[免费下载](http://t.cn/A6hBSpKF)
 
-电脑pc端：[电脑端](https://sm11.zyns.com/)
+电脑pc端：[电脑pc端](https://sm11.zyns.com/)
 
 仅供学习交流使用!
