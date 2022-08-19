@@ -1,5 +1,7 @@
-给大家分享两款外网app，亲测可用，很好用！ 我就是用这个上外网学习查询资料的
+# 求个安卓梯子加速器推荐
+给大家分享两款外网app梯子，亲测可用，很好用！ 我就是用这个上外网学习查询资料的
 
-免费下载：[免费下载](https://www.whjpmc.com/share.html?channel=s3)
+免费下载：[免费下载](https://ds.zpdrcq.cn/share.html?channel=s3)
 
 仅供学习交流使用!
+求个梯子 稳定梯子
